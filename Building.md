@@ -1,0 +1,20 @@
+# Dependencies
+
+VROOM requires the [boost library](http://www.boost.org/) and a compiler with support for C++14 (e.g. gcc 4.8 or later).
+
+# Build
+
+First get into the repo:
+
+```bash
+git clone https://github.com/jcoupey/vroom.git
+cd vroom
+```
+
+Create a `bin` folder in which the executable is built from the `makefile`:
+
+```bash
+mkdir bin 
+cd src/
+make
+```
