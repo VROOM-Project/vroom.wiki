@@ -17,7 +17,9 @@ Then create a `bin` folder in which the executable is built from the `makefile`:
 mkdir bin 
 cd src/
 make
+cd ..
 ```
+You can now run the executable at `./bin/vroom`.
 
 ## Note on releases
 
