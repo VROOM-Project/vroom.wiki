@@ -18,3 +18,7 @@ mkdir bin
 cd src/
 make
 ```
+
+## Note on releases
+
+Building from the default checkout branch (`master`) as described above will let you use the latest tagged release. However, depending on the development pace, this release branch can sometimes be quite behind the latest commits in term of functionality and performance. In that case, it is recommended to build from the `develop` branch.
