@@ -20,6 +20,8 @@ VROOM will default to using OSRM for all routing-related matters, such as comput
 
 If the OSRM server is running on the same machine on the default port (5000), all is fine. Otherwise the `-a` and `-p` options are required to set the corresponding address and port for the server (see complete usage and options list below).
 
+**Important:** if you plan to use a number of locations that overpass the default maximum in OSRM `table` and `viaroute` plugins, you have to set the `--max-table-size` and `--max-viaroute-size` options accordingly for `osrm-routed`.
+
 ## Complete usage and options list
 
 ```
