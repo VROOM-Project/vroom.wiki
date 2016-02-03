@@ -6,23 +6,23 @@ A discussion on the performance of VROOM v0.2, along with detailed results can b
 
 ## Sample examples
 
-### 200 points TSPLIB instance kroB200
+### 150 points TSPLIB instance kroB150
 
-A 200 cities problem. The travel costs are computed using euclidean distance with the provided coordinates.
+A 150 cities problem. The travel costs are computed using euclidean distance with the provided coordinates.
 
-![nrw1379](http://coupey.fr/vroom/tsplib/kroB200.png)
+![kroB150](http://coupey.fr/vroom/tsplib/kroB150.png)
 
-Tour computing time (including TSPLIB file parsing): 23 milliseconds.
+Tour computing time (including TSPLIB file parsing): 6 milliseconds.
 
-Total distance: 30042.
+Total distance: 26444.
 
-Solution quality: +2.06% from optimal solution (29437).
+Solution quality: +1.20% from optimal solution (26130).
 
 Download:
 
-* [request](http://coupey.fr/vroom/tsplib/kroB200.tsp)
+* [request](http://coupey.fr/vroom/tsplib/kroB150.tsp)
 
-* [output](http://coupey.fr/vroom/tsplib/solutions/kroB200_sol.json)
+* [output](http://coupey.fr/vroom/tsplib/solutions/kroB150_sol.json)
 
 ### 1379 points TSPLIB instance nrw1379
 
@@ -30,11 +30,11 @@ Tour of 1379 places in Nordrhein-Westfalen. The travel costs are computed using 
 
 ![nrw1379](http://coupey.fr/vroom/tsplib/nrw1379.png)
 
-Tour computing time (including TSPLIB file parsing): 8.1s.
+Tour computing time (including TSPLIB file parsing): 5.5s.
 
-Total distance: 58130.
+Total distance: 58414.
 
-Solution quality: +2.63% from optimal solution (56638).
+Solution quality: +3.14% from optimal solution (56638).
 
 Download:
 
