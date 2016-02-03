@@ -1,19 +1,36 @@
 ## Input arguments
 
+### Round trips
+
 Use your list of locations as command-line argument:
 
 ```bash
 vroom "loc=lat,lon&loc=lat,lon[&loc=lat,lon...]"
 ```
+### User-defined start and/or end
+
+It can be useful to compute "open" trips that contain no return to the start after the last location.
+
+* Add option `-s` to force starting an open trip at the first input location. The end location is then chosen during the optimization process.
+
+* Add option `-e` to force ending an open trip at the last input location. The start location is then chosen during the optimization process.
+
+* Options `-s` and `-e` can be combined to force both start and end location.
 
 ## Using an input file
 
-To keep commands to a decent length and store the input, use a file containing the locations (same syntax as above) and pass its path as `-i` argument.
+To keep commands to a decent length and store the input, use a file containing the locations and pass its path as `-i` argument.
 
 ```bash
 vroom -i myfile
 ```
+The input file uses the same syntax as above for locations, which can also be displayed one per line for convenience.
 
+```
+loc=lat,lon
+&loc=lat,lon
+[&loc=lat,lon...]
+```
 ## Use with OSRM
 
 VROOM will default to using OSRM for all routing-related matters, such as computing the cost matrix and getting the detailed route geometry once the solution is computed.
@@ -26,19 +43,24 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 ```
 $ vroom -h
-VROOM Copyright (C) 2015, Julien Coupey
+VROOM Copyright (C) 2015-2016, Julien Coupey
 Usage :
-    vroom [OPTION]... "loc=lat,lon&loc=lat,lon[&loc=lat,lon...]"
-    vroom [OPTION]... -i FILE
+	vroom [OPTION]... "loc=lat,lon&loc=lat,lon[&loc=lat,lon...]"
+	vroom [OPTION]... -i FILE
 Options:
-    -a=ADDRESS   OSRM server name ("0.0.0.0")
-    -p=PORT,     OSRM listening port (5000)
-    -g,          get detailed route geometry for the solution
-    -o=OUTPUT,   output file name
-    -i=FILE,     read input from FILE rather than from
-                 command-line
-    -t,          read input file from -i option as TSPLIB format
-    -v,          turn on verbose output
+	-a=ADDRESS	 OSRM server address ("0.0.0.0")
+	-p=PORT,	 OSRM listening port (5000)
+	-g,		 get detailed route geometry for the solution
+	-i=FILE,	 read input from FILE rather than from
+			 command-line
+	-o=OUTPUT,	 output file name
+	-t,		 read input file from -i option as TSPLIB format
+	-s,		 compute an "open" route (not a tour), starting at
+			 the first input location
+	-e,		 compute an "open" route (not a tour), ending at
+			 the last input location
+	-v,		 turn on verbose output
+	-V,		 turn on verbose output with all details
 
 This program is distributed under the terms of the GNU General Public
 License, version 3, and comes with ABSOLUTELY NO WARRANTY.
