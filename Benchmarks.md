@@ -10,7 +10,7 @@ A discussion on the performance of VROOM v0.2, along with detailed results can b
 
 A 150 cities problem. The travel costs are computed using euclidean distance with the provided coordinates.
 
-![kroB150](http://coupey.fr/vroom/tsplib/kroB15O.png)
+![kroB150](http://coupey.fr/vroom/tsplib/kroB150.png)
 
 Tour computing time (including TSPLIB file parsing): 6 milliseconds.
 
