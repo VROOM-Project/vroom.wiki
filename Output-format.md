@@ -1,10 +1,12 @@
 The solution is described in `json` format.
 
+* `tour`: array describing the route as an ordered list of location ranks;
+
 * `route`: array containing the ordered list of locations;
 
 * `route_type`: either `open` (when using `-s` or `-e`) or `loop` when computing a round trip;
 
-* `tour`: array describing the route as an ordered list of location ranks;
+* `solution_cost`: cost of the found solution, estimated from the cost matrix used while solving;
 
 * `route_geometry`: detailed route compressed as
   [polyline](http://code.google.com/apis/maps/documentation/utilities/polylinealgorithm.html) (`-g` option only);
@@ -12,8 +14,6 @@ The solution is described in `json` format.
 * `total_time`: total travel time in seconds (`-g` option only);
 
 * `total_distance`: total distance in meters (`-g` option only);
-
-* `solution_cost`: cost of the found solution, estimated from the cost matrix used while solving;
 
 * `computing_times`
     * `matrix_loading`: time required to compute the cost matrix;
