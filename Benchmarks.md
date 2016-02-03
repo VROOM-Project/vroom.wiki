@@ -10,7 +10,7 @@ A discussion on the performance of VROOM v0.2, along with detailed results can b
 
 A 150 cities problem. The travel costs are computed using euclidean distance with the provided coordinates.
 
-![kroB150](http://coupey.fr/vroom/tsplib/kroB150.png)
+![kroB150](http://coupey.fr/vroom/tsplib/kroB15O.pn)
 
 Tour computing time (including TSPLIB file parsing): 6 milliseconds.
 
@@ -28,7 +28,7 @@ Download:
 
 Tour of 1379 places in Nordrhein-Westfalen. The travel costs are computed using euclidean distance with the provided coordinates.
 
-![nrw1379](http://coupey.fr/vroom/tsplib/nrw1379.png)
+![nrw1379](http://coupey.fr/vroom/tsplib/nrw1379.pn)
 
 Tour computing time (including TSPLIB file parsing): 5.5s.
 
