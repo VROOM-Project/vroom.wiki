@@ -2,7 +2,7 @@
 
 ## Comprehensive study
 
-A discussion on the performance of VROOM v0.2, along with detailed results can be found [here](http://coupey.fr/vroom/tsplib/vroom_tsplib.pdf). Spoiler: good results achieved in short computing times.
+There is a [discussion on the performance of VROOM v0.3](http://coupey.fr/vroom/tsplib/vroom_tsplib.pdf), along with detailed results. Spoiler: good results achieved in short computing times.
 
 ## Sample examples
 
