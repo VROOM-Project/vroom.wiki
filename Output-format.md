@@ -2,6 +2,8 @@ The solution is described in `json` format.
 
 * `route`: array containing the ordered list of locations;
 
+* `route_type`: either `open` (when using `-s` or `-e`) or `loop` when computing a round trip;
+
 * `tour`: array describing the route as an ordered list of location ranks;
 
 * `route_geometry`: detailed route compressed as
