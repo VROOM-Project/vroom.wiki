@@ -45,22 +45,22 @@ If the OSRM server is running on the same machine on the default port (5000), al
 $ vroom -h
 VROOM Copyright (C) 2015-2016, Julien Coupey
 Usage :
-	vroom [OPTION]... "loc=lat,lon&loc=lat,lon[&loc=lat,lon...]"
-	vroom [OPTION]... -i FILE
+        vroom [OPTION]... "loc=lat,lon&loc=lat,lon[&loc=lat,lon...]"
+        vroom [OPTION]... -i FILE
 Options:
-	-a=ADDRESS	 OSRM server address ("0.0.0.0")
-	-p=PORT,	 OSRM listening port (5000)
-	-g,		 get detailed route geometry for the solution
-	-i=FILE,	 read input from FILE rather than from
-			 command-line
-	-o=OUTPUT,	 output file name
-	-s,		 compute an "open" route (not a tour), starting at
-			 the first input location
-	-e,		 compute an "open" route (not a tour), ending at
-			 the last input location
-	-t,		 number of threads to use
-	-v,		 turn on verbose output
-	-V,		 turn on verbose output with all details
+        -a=ADDRESS      OSRM server address ("0.0.0.0")
+        -p=PORT,        OSRM listening port (5000)
+        -g,             get detailed route geometry for the solution
+        -i=FILE,        read input from FILE rather than from
+                        command-line
+        -o=OUTPUT,      output file name
+        -s,             compute an "open" route (not a tour), starting at
+                        the first input location
+        -e,             compute an "open" route (not a tour), ending at
+                        the last input location
+        -t,             number of threads to use
+        -v,             turn on verbose output
+        -V,             turn on verbose output with all details
 ```
 
 ## User-defined cost matrix
