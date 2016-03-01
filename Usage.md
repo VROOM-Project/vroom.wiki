@@ -54,16 +54,13 @@ Options:
 	-i=FILE,	 read input from FILE rather than from
 			 command-line
 	-o=OUTPUT,	 output file name
-	-t,		 read input file from -i option as TSPLIB format
 	-s,		 compute an "open" route (not a tour), starting at
 			 the first input location
 	-e,		 compute an "open" route (not a tour), ending at
 			 the last input location
+	-t,		 number of threads to use
 	-v,		 turn on verbose output
 	-V,		 turn on verbose output with all details
-
-This program is distributed under the terms of the GNU General Public
-License, version 3, and comes with ABSOLUTELY NO WARRANTY.
 ```
 
 ## User-defined cost matrix
@@ -72,14 +69,6 @@ VROOM can easily run on user-defined problems, either by providing an explicit c
 
 The required syntax follows the [TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/)
 format, for two reasons: the format is quite simple and this allows to run the code on this well-known benchmark (see [[Benchmark]]).
-
-### Basic usage
-
-The `-t` option specifies that a TSPLIB file should be expected as input.
-
-```bash
-vroom -t -i myfile.tsp
-```
 
 ### Supported syntax
 
