@@ -2,7 +2,7 @@
 
 ## Comprehensive study
 
-There is a [discussion on the performance of VROOM v0.3](http://coupey.fr/vroom/tsplib/vroom_tsplib.pdf), along with detailed results. Spoiler: good results achieved in short computing times.
+There is a [discussion on the performance of VROOM v0.3.1](http://coupey.fr/vroom/tsplib/vroom_tsplib.pdf), along with detailed results. Spoiler: good results achieved in short computing times.
 
 ## Sample examples
 
@@ -12,7 +12,7 @@ A 150 cities problem. The travel costs are computed using euclidean distance wit
 
 ![kroB150](http://coupey.fr/vroom/tsplib/kroB150.png)
 
-Tour computing time (including TSPLIB file parsing): 6 milliseconds.
+Tour computing time (including TSPLIB file parsing): 5 milliseconds.
 
 Total distance: 26444.
 
@@ -30,7 +30,7 @@ Tour of 1379 places in Nordrhein-Westfalen. The travel costs are computed using 
 
 ![nrw1379](http://coupey.fr/vroom/tsplib/nrw1379.png)
 
-Tour computing time (including TSPLIB file parsing): 5.5s.
+Tour computing time (including TSPLIB file parsing): 2.5s.
 
 Total distance: 58414.
 
