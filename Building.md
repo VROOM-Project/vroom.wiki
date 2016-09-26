@@ -19,8 +19,4 @@ cd src/
 make
 cd ..
 ```
-You can now run the executable at `./bin/vroom`.
-
-## Note on releases
-
-Building from the default checkout branch (`master`) as described above will let you use the latest tagged release. However, depending on the development pace, this release branch can sometimes be quite behind the latest commits in term of functionality and performance. In that case, it is recommended to build from the `develop` branch.
+You can now run the executable at `./bin/vroom` (see [usage](https://github.com/VROOM-Project/vroom/wiki/Usage)).
