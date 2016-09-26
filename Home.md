@@ -4,5 +4,5 @@ To get an idea of what this is all about, check out the [demo frontend](http://m
 
 1. [[Building]]
 2. [[Usage]]
-3. [[Output format]]
+3. [[Demo server]]
 4. [[Benchmarks]]
