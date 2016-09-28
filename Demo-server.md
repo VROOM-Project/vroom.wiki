@@ -31,6 +31,6 @@ Note that if omitting `"options":{"g":true}` in the json, you get the solution w
 
 ## Setting up your own local demo
 
-1. [Install  VROOM](https://github.com/VROOM-Project/vroom/wiki/Building) and [OSRM](https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM).
+1. Install [VROOM](https://github.com/VROOM-Project/vroom/wiki/Building) v1.0.0 or later and [OSRM](https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM) v5.0.0 or later.
 2. Run [vroom-express](https://github.com/VROOM-Project/vroom-express) to expose VROOM's API over http requests.
 3. Serve [vroom-frontend](https://github.com/VROOM-Project/vroom-frontend).
