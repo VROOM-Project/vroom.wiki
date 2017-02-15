@@ -4,11 +4,12 @@ VROOM requires the [boost library](http://www.boost.org/) and a compiler with su
 
 ## Build
 
-First get into the repo:
+First get into the repo and checkout the latest stable version:
 
 ```bash
 git clone https://github.com/jcoupey/vroom.git
 cd vroom
+git checkout v1.0.0
 ```
 
 Then create a `bin` folder in which the executable is built from the `makefile`:
