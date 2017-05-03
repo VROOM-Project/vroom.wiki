@@ -9,7 +9,7 @@ First get into the repo and checkout the latest stable version:
 ```bash
 git clone https://github.com/jcoupey/vroom.git
 cd vroom
-git checkout v1.0.0
+git checkout v1.1.0
 ```
 
 Then create a `bin` folder in which the executable is built from the `makefile`:
