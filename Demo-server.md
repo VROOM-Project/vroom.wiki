@@ -9,7 +9,7 @@ The demo server at `http://solver.vroom-project.org` is hosted by [ens2m](https:
 ### Usage policy
 
 - Any commercial usage is strictly prohibited.
-- Problem sizes are strictly limited to 50 jobs per query.
+- Problem sizes are strictly limited to 100 jobs per query.
 - Excessive use in number of queries is prohibited and will get users blocked.
 - There is absolutely **no guarantee** of availability at any time.
 - There is absolutely **no guarantee** regarding the quality, validity and consistence of the provided solutions. The demo server might (and will) run potentially unstable code under development.
