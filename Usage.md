@@ -1,3 +1,7 @@
+## TL;DR
+
+[API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
+
 ## Input and output
 
 The problem can be read from standard input:
@@ -12,7 +16,7 @@ vroom -i myfile
 ```
 The solution is written to standard output unless a file name is specified with `-o`.
 
-See [the documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) for input and output syntax and examples.
+See [the API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) for input and output syntax and examples.
 
 ## Use with OSRM
 
@@ -22,46 +26,26 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 **Important:** if you plan to use a number of locations that overpass the default maximum in OSRM `table` and `route` plugins, you have to set the `--max-table-size` and `--max-viaroute-size` options accordingly for `osrm-routed`.
 
-## Complete usage and options list for v1.0.0
+## User-defined cost matrix
+
+VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md#matrix).
+
+## Complete usage and options list for v1.2.0
 
 ```
 $ vroom -h
-VROOM Copyright (C) 2015-2016, Julien Coupey
-Version: 1.0.0
+VROOM Copyright (C) 2015-2018, Julien Coupey
+Version: 1.2.0
 Usage:
 	vroom [OPTION]... "INPUT"
 	vroom [OPTION]... -i FILE
 Options:
-	-a ADDRESS	 OSRM server address ("0.0.0.0")
-	-p PORT,	 OSRM listening port (5000)
-	-g,		 get detailed route geometry for the solution
-	-i FILE,	 read input from FILE rather than from
-			 command-line
-	-o OUTPUT,	 output file name
-	-t THREADS,	 number of threads to use
-	-v,		 turn on verbose output
-	-V,		 turn on verbose output with all details
+	-a ADDRESS (="0.0.0.0")	 OSRM server address
+	-p PORT (=5000),	 OSRM listening port
+	-g,			 add detailed route geometry and indicators
+	-i FILE,		 read input from FILE rather than from stdin
+	-l,			 use libosrm rather than osrm-routed
+	-o OUTPUT,		 output file name
+	-t THREADS (=4),	 number of threads to use
+	-x EXPLORE (=1),	 exploration level to use (0..5)
 ```
-
-## User-defined cost matrix
-
-VROOM can easily run on user-defined problems, either by providing an explicit cost matrix or by listing the locations along with the way distances should be computed.
-
-The required syntax follows the [TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/)
-format, for two reasons: the format is quite simple and this allows to run the code on this well-known benchmark (see [[Benchmark]]).
-
-### Supported syntax
-
-Because of the variety of instances that have been described in TSPLIB, the syntax can seem a little picky and redundant. Only a subset is required or supported in VROOM, but it should be enough for most use-cases.
-
-* Mandatory tags:
-    * DIMENSION
-    * EDGE_WEIGHT_TYPE
-
-* Supported use-cases
-    * problems with provided list of nodes (with `EDGE_WEIGHT_TYPE` among `GEO`, `EUC_2D`, `CEIL_2D`, `ATT`);
-    * problems with detailed matrix (with `EDGE_WEIGHT_TYPE:EXPLICIT` and `EDGE_WEIGHT_FORMAT` among `FULL_MATRIX`, `UPPER_ROW`, `UPPER_DIAG_ROW` and `LOWER_DIAG_ROW`).
-
-### Open trips with TSPLIB format
-
-To be consistent with the TSPLIB specification, VROOM defaults to computing a round trip that starts and end at the first input location. Open trips can be computed using the additional `START` and/or `END` keywords to specify which input locations should be used for route start and/or end.
