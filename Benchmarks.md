@@ -1,43 +1,34 @@
-[TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is the reference benchmark for TSP solving.
+All computations done with `vroom` `v1.2.0` on a machine using an Intel Xeon E5-1620 CPU @ 3.50GHz, 4c/8t.
 
-## Comprehensive study
+# TSP
 
-There is a [discussion on the performance of VROOM v0.3.1](http://vroom-project.org/benchmarks/tsplib/vroom_tsplib.pdf), along with detailed results. Spoiler: good results achieved in short computing times.
+## TSPLIB
 
-## Sample examples
+[TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is the reference benchmark for TSP. We use all instances described using euclidean distance (`EDGE_WEIGHT_TYPE = EUC_2D`).
 
-### 150 points TSPLIB instance kroB150
+All required instances and scripts are available to [reproduce results](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/TSP).
 
-A 150 cities problem. The travel costs are computed using euclidean distance with the provided coordinates.
+### Benchmark description
 
-![kroB150](http://vroom-project.org/benchmarks/tsplib/kroB150.png)
+- 78 instances
+- Sizes ranging from 50 to 18,511 points
+- Average size around 1,170 points
 
-Tour computing time (including TSPLIB file parsing): 5 milliseconds.
+### Global indicators
 
-Total distance: 26444.
+- Median computing time: 66 ms
+- Average gap to optimal solution: +3.0%
+- Worst gap to optimal solution: +7.6%
 
-Solution quality: +1.20% from optimal solution (26130).
+### Examples
 
-Download:
-
-* [request](http://vroom-project.org/benchmarks/tsplib/kroB150.tsp)
-
-* [output](http://vroom-project.org/benchmarks/tsplib/solutions/kroB150_sol.json)
-
-### 1379 points TSPLIB instance nrw1379
-
-Tour of 1379 places in Nordrhein-Westfalen. The travel costs are computed using euclidean distance with the provided coordinates.
-
-![nrw1379](http://vroom-project.org/benchmarks/tsplib/nrw1379.png)
-
-Tour computing time (including TSPLIB file parsing): 2.5s.
-
-Total distance: 58414.
-
-Solution quality: +3.14% from optimal solution (56638).
-
-Download:
-
-* [request](http://vroom-project.org/benchmarks/tsplib/nrw1379.tsp)
-
-* [output](http://vroom-project.org/benchmarks/tsplib/solutions/nrw1379_sol.json)
+|Instance | Size | Computing time | Gap|
+|:--------|-----:|:--------------:|:--:|
+|kroA100 | 100 | 5 ms | +0.3\%|
+|kroB200 | 200 | 13 ms | +2.0\%|
+|d493 | 493 | 196 ms | +4.3\%|
+|u1060 | 1,060 | 865 ms | +2.1\%|
+|u2152 | 2,152 | 2.5 s | +4.7\%|
+|rl5915 | 5,915 | 33.7 s | +2.3\%|
+|usa13509 | 13,509 |22 m| +2.9\%|
+|d18512 | 18,512 | 57 m| +3.0\%|
