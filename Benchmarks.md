@@ -4,7 +4,7 @@ All computations done with `vroom` `v1.2.0` on a machine using an Intel Xeon E5-
 
 ## TSPLIB
 
-[TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is the reference benchmark for TSP. We use all instances described using euclidean distance (`EDGE_WEIGHT_TYPE = EUC_2D`).
+[TSPLIB](https://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95/) is the reference benchmark for TSP. We use all instances described using euclidean distance (`EDGE_WEIGHT_TYPE = EUC_2D`).
 
 All required instances and scripts are available to [reproduce results](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/TSP).
 
