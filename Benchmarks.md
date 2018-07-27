@@ -1,4 +1,4 @@
-All computations done with `vroom` `v1.2.0` on a machine using an Intel Xeon E5-1620 CPU @ 3.50GHz, 4c/8t.
+All computations done on a machine using an Intel Xeon E5-1620 CPU @ 3.50GHz, 4c/8t.
 
 # CVRP
 
@@ -17,6 +17,8 @@ All required instances and scripts are available to [reproduce results](https://
 - Average capacity tightness (*total job demand* / *total vehicle capacity*): 0.95
 
 ### Global indicators
+
+Using `v1.2.0`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
@@ -53,7 +55,9 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-- Median computing time: 66 ms
+Using current `master` at `4463af7`.
+
+- Median computing time: 28 ms
 - Average gap to optimal solution: +3.0%
 - Worst gap to optimal solution: +7.6%
 
@@ -61,11 +65,11 @@ All required instances and scripts are available to [reproduce results](https://
 
 |Instance | Size | Computing time | Gap|
 |:--------|-----:|:--------------:|:--:|
-|kroA100 | 100 | 5 ms | +0.3\%|
-|kroB200 | 200 | 13 ms | +2.0\%|
-|d493 | 493 | 196 ms | +4.3\%|
-|u1060 | 1,060 | 865 ms | +2.1\%|
-|u2152 | 2,152 | 2.5 s | +4.7\%|
-|rl5915 | 5,915 | 33.7 s | +2.3\%|
-|usa13509 | 13,509 |22 m| +2.9\%|
-|d18512 | 18,512 | 57 m| +3.0\%|
+|kroA100 | 100 | 5 ms | +0.0\%|
+|kroB200 | 200 | 9 ms | +1.7\%|
+|d493 | 493 | 48 ms | +3.8\%|
+|u1060 | 1,060 | 328 ms | +3.0\%|
+|u2152 | 2,152 | 1610 ms | +4.9\%|
+|rl5915 | 5,915 | 25.8 s | +2.4\%|
+|usa13509 | 13,509 |14 m| +3.0\%|
+|d18512 | 18,512 | 35 m| +2.9\%|
