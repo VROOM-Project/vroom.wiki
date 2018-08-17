@@ -18,15 +18,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.2.0`.
+Using `master` at `3979d76`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 87ms | 1019ms |
-| Longest computing time | 9.1s | 254.3s |
-| Jobs assigned | 99.67\% | 99.88\% |
-| Solutions with all jobs | 162 (85.7\%) | 171 (90.5\%) |
-| Best known solutions | 8 (4.2\%) | 30 (15.9\%) |
+| Median computing time | 23ms | 363ms |
+| Longest computing time | 2.9s | 53.7s |
+| Jobs assigned | 99.68\% | 99.86\% |
+| Solutions with all jobs | 162 (85.7\%) | 169 (89.4\%) |
+| Best known solutions | 8 (4.2\%) | 33 (17.5\%) |
 
 ### Gaps to best known solutions
 
@@ -35,9 +35,9 @@ Only reported for instances with all jobs assigned, so cost comparison makes sen
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
 | Minimum gap | +0.00\% | +0.00\% |
-| Median gap | +3.95\% | +1.35\% |
-| Average gap | +4.81\% | +2.23\% |
-| Worst gap | +21.45\% | +12.95\% |
+| Median gap | +3.99\% | +1.18\% |
+| Average gap | +4.90\% | +2.19\% |
+| Worst gap | +24.10\% | +15.15\% |
 
 # TSP
 
@@ -55,7 +55,7 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using current `master` at `4463af7`.
+Using `master` at `4463af7`.
 
 - Median computing time: 28 ms
 - Average gap to optimal solution: +3.0%
