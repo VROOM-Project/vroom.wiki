@@ -21,7 +21,7 @@ The demo server at `http://solver.vroom-project.org` is hosted by [ens2m](https:
 
 ### Usage example
 
-See the [API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) for input syntax.
+See the [API documentation](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md) for input syntax.
 
 ```
 curl --header "Content-Type:application/json" --data '{"vehicles":[{"id":0,"start":[2.3526,48.8604],"end":[2.3526,48.8604]}],"jobs":[{"id":0,"location":[2.3691,48.8532]},{"id":1,"location":[2.2911,48.8566]}],"options":{"g":true}}' http://solver.vroom-project.org
