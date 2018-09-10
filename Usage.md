@@ -1,6 +1,6 @@
 ## TL;DR
 
-[API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
+[API documentation](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md)
 
 ## Input and output
 
@@ -16,7 +16,7 @@ vroom -i myfile
 ```
 The solution is written to standard output unless a file name is specified with `-o`.
 
-See [the API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) for input and output syntax and examples.
+See [the API documentation](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md) for input and output syntax and examples.
 
 ## Use with OSRM
 
@@ -28,7 +28,7 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 ## User-defined cost matrix
 
-VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md#matrix).
+VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md#matrix).
 
 ## Complete usage and options list for v1.2.0
 
