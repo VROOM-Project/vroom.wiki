@@ -18,12 +18,12 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using dev version at `39ff34d`.
+Using `v1.3.0-rc.2`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 35ms | 668ms |
-| Longest computing time | 2.3s | 109.3s |
+| Median computing time | 31ms | 569ms |
+| Longest computing time | 1.9s | 95.8s |
 | Jobs assigned | 99.57\% | 99.86\% |
 | Solutions with all jobs | 158 (83.6\%) | 171 (90.5\%) |
 | Best known solutions | 14 (7.4\%) | 42 (22.2\%) |
