@@ -30,6 +30,18 @@ Using `v1.3.0-rc.2` with `-x 5` and comparing to best known solutions targeting 
 | Average gap | +1.77\% |
 | Worst gap | +7.77\% |
 
+### Results by problem class
+
+Comparison to best known solutions (BKS) targeting cumulated travel time (CTT). Cumulated number of vehicles (CNV) is only reported for the record.
+
+| Class | C1 | C2 | R1 | R2 | RC1 | RC2 | Total |
+|:------|---:|---:|---:|---:|----:|----:|------:|
+| BKS CNV | 10.0 | 3.0 | 13.25 | 5.36 | 12.88 | 6.25 | 485 |
+| BKS CTT | 828.38 | 589.86 | 1175.75 | 878.41 | 1340.02 | 1004.21 | 54,699 |
+| VROOM CNV | 10.0 | 3.0 | 13.42 | 4.18 | 13.13 | 5.38 | 469 |
+| VROOM CTT | 828.38 | 589.86 | 1190.24 | 911.17 | 1360.03 | 1039.80 | 55,678 |
+| CTT gap | +0.00\% | +0.00\% | +1.23\% | +3.73\% | +1.49\% | +3.54\% | +1.79 |
+
 # CVRP
 
 ## CVRPLIB
