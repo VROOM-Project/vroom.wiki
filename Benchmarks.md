@@ -1,5 +1,35 @@
 All computations done on a machine using an Intel Xeon E5-1620 CPU @ 3.50GHz, 4c/8t.
 
+# VRPTW
+
+## Solomon
+
+The [Solomon benchmark](http://web.cba.neu.edu/~msolomon/problems.htm) is used as a reference in most research papers including time window constraints.
+
+All required instances and scripts are available to [reproduce results](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW).
+
+### Benchmark description
+
+56 instances with 100 jobs, grouped in classes C (clustered), R (random), RC (mix of both), and 1 or 2 for short or long planning horizon.
+
+### Global indicators
+
+Using `v1.3.0-rc.2` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
+
+| Computing times | (ms) |
+|:------------------|------------:|
+| Average | 827 |
+| Median | 873 |
+| Longest | 1467 |
+
+| Quality |  |
+|:------------------|------------:|
+| Best known solutions | 13 (23.2\%) |
+| Minimum gap | +0.00\% |
+| Median gap | +1.11\% |
+| Average gap | +1.77\% |
+| Worst gap | +7.77\% |
+
 # CVRP
 
 ## CVRPLIB
