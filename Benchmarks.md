@@ -97,21 +97,21 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `master` at `4463af7`.
+Using `v1.3.0-rc.2`.
 
-- Median computing time: 28 ms
-- Average gap to optimal solution: +3.0%
-- Worst gap to optimal solution: +7.6%
+- Median computing time: 36 ms
+- Average gap to optimal solution: +2.79%
+- Worst gap to optimal solution: +6.37%
 
 ### Examples
 
 |Instance | Size | Computing time | Gap|
 |:--------|-----:|:--------------:|:--:|
-|kroA100 | 100 | 5 ms | +0.0\%|
-|kroB200 | 200 | 9 ms | +1.7\%|
-|d493 | 493 | 48 ms | +3.8\%|
-|u1060 | 1,060 | 328 ms | +3.0\%|
-|u2152 | 2,152 | 1610 ms | +4.9\%|
-|rl5915 | 5,915 | 25.8 s | +2.4\%|
-|usa13509 | 13,509 |14 m| +3.0\%|
-|d18512 | 18,512 | 35 m| +2.9\%|
+|kroA100 | 100 | 5ms | +0.0\%|
+|a280 | 280 | 16ms | +1.12\%|
+|d657 | 657 | 98ms | +3.96\%|
+|u1060 | 1,060 | 288ms | +2.47\%|
+|u2152 | 2,152 | 1706ms | +4.36\%|
+|rl5915 | 5,915 | 25s | +2.14\%|
+|usa13509 | 13,509 |14m5s | +3.13\%|
+|d18512 | 18,512 | 34m40s | +2.99\%|
