@@ -1,4 +1,4 @@
-## Solving a problem without accessing an OSRM server
+## Create a problem instance that can be solved without accessing an OSRM server
 
 Being able to solve a problem without an OSRM server at hand can be convenient in several situations.
 
