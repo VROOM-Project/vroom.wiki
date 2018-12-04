@@ -1,6 +1,6 @@
 ## TL;DR
 
-[API documentation](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md)
+API documentation for [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) or [`v1.2.0`](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -15,8 +15,6 @@ or from a file, using the `-i` flag.
 vroom -i myfile
 ```
 The solution is written to standard output unless a file name is specified with `-o`.
-
-See [the API documentation](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md) for input and output syntax and examples.
 
 ## Use with OSRM
 
