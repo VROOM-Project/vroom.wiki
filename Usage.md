@@ -26,7 +26,7 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 ## User-defined cost matrix
 
-VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.2/docs/API.md#matrix).
+VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.3/docs/API.md#matrix).
 
 ## Complete usage and options list for v1.3.0
 
