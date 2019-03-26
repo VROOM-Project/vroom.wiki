@@ -1,6 +1,6 @@
 ## Dependencies
 
-VROOM requires the [boost library](http://www.boost.org/) and a compiler with support for C++14 (e.g. gcc 4.8 or later).
+VROOM requires the [boost library](http://www.boost.org/) and a compiler with support for C++14.
 
 ## Build
 
@@ -14,7 +14,7 @@ cd vroom
 ### Optionally checkout the latest stable release
 
 ```
-git checkout v1.3.0
+git checkout v1.4.0
 ```
 
 ### Compile
