@@ -1,6 +1,6 @@
 ## TL;DR
 
-API documentation for [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) or [`v1.3.0`](https://github.com/VROOM-Project/vroom/blob/release/1.3/docs/API.md) (latest stable release).
+API documentation for [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) or [`v1.4.0`](https://github.com/VROOM-Project/vroom/blob/release/1.4/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -28,22 +28,22 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.3/docs/API.md#matrix).
 
-## Complete usage and options list for v1.3.0
+## Complete usage and options list for v1.4.0
 
 ```
 $ vroom -h
-VROOM Copyright (C) 2015-2018, Julien Coupey
-Version: 1.3.0
+VROOM Copyright (C) 2015-2019, Julien Coupey
+Version: 1.4.0
 Usage:
 	vroom [OPTION]... "INPUT"
 	vroom [OPTION]... -i FILE
 Options:
-	-a ADDRESS (="0.0.0.0")	 OSRM server address
-	-p PORT (=5000),	 OSRM listening port
-	-g,			 add detailed route geometry and indicators
-	-i FILE,		 read input from FILE rather than from stdin
-	-l,			 use libosrm rather than osrm-routed
-	-o OUTPUT,		 output file name
-	-t THREADS (=4),	 number of threads to use
-	-x EXPLORE (=5),	 exploration level to use (0..5)
+	-a PROFILE:HOST (=car:0.0.0.0)	 routing server
+	-g,				 add detailed route geometry and indicators
+	-i FILE,			 read input from FILE rather than from stdin
+	-o OUTPUT,			 output file name
+	-p PROFILE:PORT (=car:5000),	 routing server port
+	-r ROUTER (=osrm),		 osrm, libosrm or ors
+	-t THREADS (=4),		 number of threads to use
+	-x EXPLORE (=5),		 exploration level to use (0..5)
 ```
