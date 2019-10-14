@@ -14,7 +14,7 @@ cd vroom
 ### Optionally checkout the latest stable release
 
 ```
-git checkout v1.4.0
+git checkout v1.5.0
 ```
 
 ### Compile
