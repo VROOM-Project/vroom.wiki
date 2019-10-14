@@ -14,13 +14,13 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.3.0-rc.2` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
+Using `v1.5.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 827 |
-| Median | 873 |
-| Longest | 1467 |
+| Average | 431 |
+| Median | 493 |
+| Longest | 605 |
 
 | Quality |  |
 |:------------------|------------:|
@@ -60,15 +60,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.3.0-rc.2`.
+Using `v1.5.0`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 31ms | 569ms |
-| Longest computing time | 1.9s | 95.8s |
-| Jobs assigned | 99.57\% | 99.86\% |
-| Solutions with all jobs | 158 (83.6\%) | 171 (90.5\%) |
-| Best known solutions | 14 (7.4\%) | 42 (22.2\%) |
+| Median computing time | 35ms | 696ms |
+| Longest computing time | 2.6s | 167.2s |
+| Jobs assigned | 99.54\% | 99.85\% |
+| Solutions with all jobs | 159 (84.1\%) | 168 (88.9\%) |
+| Best known solutions | 13 (6.9\%) | 42 (22.2\%) |
 
 ### Gaps to best known solutions
 
@@ -77,9 +77,9 @@ Only reported for instances with all jobs assigned, so cost comparison makes sen
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
 | Minimum gap | +0.00\% | +0.00\% |
-| Median gap | +2.80\% | +0.89\% |
-| Average gap | +3.24\% | +1.73\% |
-| Worst gap | +19.07\% | +10.08\% |
+| Median gap | +2.95\% | +1.02\% |
+| Average gap | +3.17\% | +1.67\% |
+| Worst gap | +14.19\% | +10.04\% |
 
 # TSP
 
