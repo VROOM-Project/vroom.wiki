@@ -42,6 +42,42 @@ Comparison to best known solutions (BKS) targeting cumulated travel time (CTT). 
 | VROOM CTT | 828.38 | 589.86 | 1190.24 | 911.17 | 1360.03 | 1039.80 | 55,678 |
 | CTT gap | +0.00\% | +0.00\% | +1.23\% | +3.73\% | +1.49\% | +3.54\% | +1.79 |
 
+# PDPTW
+
+## Li & Lim
+
+The [Li & Lim 100 benchmark](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) is derived from the Solomon instances with the addition of pickup and delivery constraints.
+
+All required instances and scripts are availnable to [reproduce results](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/PDPTW).
+
+### Benchmark description
+
+56 instances with around 100 jobs, grouped in classes C (clustered), R (random), RC (mix of both), and 1 or 2 for short or long planning horizon.
+
+### Global indicators
+
+Using `v1.6.0-rc.1` with `-x 5`.
+
+#### Computing times
+
+| Computing times | (ms) |
+|:------------------|------------:|
+| Average | 256 |
+| Median | 256 |
+| Longest | 422 |
+
+#### Quality
+
+We target cumulated travel time (CTT), but best known results are only reported for approaches [using the number of vehicles](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/PDPTW#optimization-objectives) as the first optimization objective. For a meaningful comparison we rule out instances `lc103`, `lc104`, `lc109` and`lr211` for which we provide solutions that are better in term of CTT but use one more vehicle than the reported "best known solution".
+
+| Quality |  |
+|:------------------|------------:|
+| Best known solutions | 24 (46.2\%) |
+| Minimum gap | +0.00\% |
+| Median gap | +0.09\% |
+| Average gap | +1.22\% |
+| Worst gap | +9.86\% |
+
 # CVRP
 
 ## CVRPLIB
