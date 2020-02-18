@@ -96,15 +96,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.5.0`.
+Using `v1.6.0`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 35ms | 696ms |
-| Longest computing time | 2.6s | 167.2s |
-| Jobs assigned | 99.54\% | 99.85\% |
-| Solutions with all jobs | 159 (84.1\%) | 168 (88.9\%) |
-| Best known solutions | 13 (6.9\%) | 42 (22.2\%) |
+| Median computing time | 41ms | 754ms |
+| Longest computing time | 2.3s | 230.2s |
+| Jobs assigned | 99.5\% | 99.9\% |
+| Solutions with all jobs | 160 (84.7\%) | 168 (88.9\%) |
+| Best known solutions | 14 (7.4\%) | 41 (21.7\%) |
 
 ### Gaps to best known solutions
 
@@ -113,9 +113,9 @@ Only reported for instances with all jobs assigned, so cost comparison makes sen
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
 | Minimum gap | +0.00\% | +0.00\% |
-| Median gap | +2.95\% | +1.02\% |
-| Average gap | +3.17\% | +1.67\% |
-| Worst gap | +14.19\% | +10.04\% |
+| Median gap | +2.81\% | +0.97\% |
+| Average gap | +3.24\% | +1.69\% |
+| Worst gap | +16.41\% | +10.01\% |
 
 # TSP
 
