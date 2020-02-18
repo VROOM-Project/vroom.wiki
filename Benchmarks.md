@@ -14,21 +14,21 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.5.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
+Using `v1.6.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 431 |
-| Median | 493 |
-| Longest | 605 |
+| Average | 456 |
+| Median | 539 |
+| Longest | 652 |
 
 | Quality |  |
 |:------------------|------------:|
 | Best known solutions | 13 (23.2\%) |
 | Minimum gap | +0.00\% |
 | Median gap | +1.11\% |
-| Average gap | +1.77\% |
-| Worst gap | +7.77\% |
+| Average gap | +1.75\% |
+| Worst gap | +8.61\% |
 
 ### Results by problem class
 
@@ -38,9 +38,9 @@ Comparison to best known solutions (BKS) targeting cumulated travel time (CTT). 
 |:------|---:|---:|---:|---:|----:|----:|------:|
 | BKS CNV | 10.0 | 3.0 | 13.25 | 5.36 | 12.88 | 6.25 | 485 |
 | BKS CTT | 828.38 | 589.86 | 1175.75 | 878.41 | 1340.02 | 1004.21 | 54,699 |
-| VROOM CNV | 10.0 | 3.0 | 13.42 | 4.18 | 13.13 | 5.38 | 469 |
-| VROOM CTT | 828.38 | 589.86 | 1190.24 | 911.17 | 1360.03 | 1039.80 | 55,678 |
-| CTT gap | +0.00\% | +0.00\% | +1.23\% | +3.73\% | +1.49\% | +3.54\% | +1.79 |
+| VROOM CNV | 10.0 | 3.0 | 13.33 | 4.36 | 13.13 | 5.25 | 469 |
+| VROOM CTT | 828.38 | 589.86 | 1190.03 | 911.56 | 1359.48 | 1038.89 | 55,668 |
+| CTT gap | +0.00\% | +0.00\% | +1.21\% | +3.77\% | +1.45\% | +3.45\% | +1.77 |
 
 # PDPTW
 
@@ -56,7 +56,7 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.6.0-rc.1` with `-x 5`.
+Using `v1.6.0` with `-x 5`.
 
 #### Computing times
 
