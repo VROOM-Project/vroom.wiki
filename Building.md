@@ -1,6 +1,12 @@
 ## Dependencies
 
-VROOM requires the [boost library](http://www.boost.org/) and a compiler with support for C++14.
+VROOM requires a compiler with support for C++14 and the [boost](http://www.boost.org/) and [OpenSSL](https://www.openssl.org/) libraries.
+
+On e.g. debian/Ubuntu:
+
+```bash
+sudo apt install libssl-dev libboost-all-dev
+```
 
 ## Build
 
@@ -8,10 +14,10 @@ VROOM requires the [boost library](http://www.boost.org/) and a compiler with su
 
 ```bash
 git clone https://github.com/VROOM-Project/vroom.git
-cd vroom
+cd vroom/src/
 ```
 
-### Optionally checkout the latest stable release
+### Checkout the latest stable release
 
 ```
 git checkout v1.6.0
@@ -20,7 +26,6 @@ git checkout v1.6.0
 ### Compile
 
 ```bash
-cd src/
 make
 cd ..
 ```
