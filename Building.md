@@ -1,4 +1,12 @@
-## Dependencies
+## Install on macOS
+
+```bash
+brew install vroom
+```
+
+## Build from sources
+
+### Dependencies
 
 VROOM requires a compiler with support for C++14 and the [boost](http://www.boost.org/) and [OpenSSL](https://www.openssl.org/) libraries.
 
@@ -8,22 +16,22 @@ On e.g. debian/Ubuntu:
 sudo apt install libssl-dev libboost-all-dev
 ```
 
-## Build
+### Build
 
-### Clone the repo
+#### Clone the repo
 
 ```bash
 git clone https://github.com/VROOM-Project/vroom.git
 cd vroom/src/
 ```
 
-### Checkout the latest stable release
+#### Checkout the latest stable release
 
 ```
 git checkout v1.6.0
 ```
 
-### Compile
+#### Compile
 
 ```bash
 make
