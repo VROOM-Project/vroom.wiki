@@ -1,5 +1,7 @@
 ## Install on macOS
 
+Using Homebrew (current supported `vroom` version is `v1.6.0`):
+
 ```bash
 brew install vroom
 ```
