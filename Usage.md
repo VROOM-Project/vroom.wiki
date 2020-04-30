@@ -1,6 +1,9 @@
-## TL;DR
+## API documentation
 
-API documentation for [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) or [`v1.6.0`](https://github.com/VROOM-Project/vroom/blob/release/1.6/docs/API.md) (latest stable release).
+Documentation for:
+
+- [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
+- [`v1.6.0`](https://github.com/VROOM-Project/vroom/blob/release/1.6/docs/API.md) (latest stable release).
 
 ## Input and output
 
