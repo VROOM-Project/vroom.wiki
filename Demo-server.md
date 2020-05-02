@@ -28,9 +28,3 @@ curl --header "Content-Type:application/json" --data '{"vehicles":[{"id":0,"star
 ```
 
 The `"options":{"g":true}` in the above request will act as the command-line `-g` flag. Omitting it will result in solutions without detailed geometry and distance indicators.
-
-## Setting up your own local demo
-
-1. Install [VROOM](https://github.com/VROOM-Project/vroom/wiki/Building) and [OSRM](https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM) v5.0.0 or later.
-2. Run [vroom-express](https://github.com/VROOM-Project/vroom-express) to expose VROOM's API over http requests.
-3. Serve [vroom-frontend](https://github.com/VROOM-Project/vroom-frontend).
