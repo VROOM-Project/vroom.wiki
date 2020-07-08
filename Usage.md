@@ -3,7 +3,7 @@
 Documentation for:
 
 - [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
-- [`v1.6.0`](https://github.com/VROOM-Project/vroom/blob/release/1.6/docs/API.md) (latest stable release).
+- [`v1.7.0`](https://github.com/VROOM-Project/vroom/blob/release/1.7/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -31,12 +31,12 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.3/docs/API.md#matrix).
 
-## Complete usage and options list for v1.6.0
+## Complete usage and options list for v1.7.0
 
 ```
 $ vroom -h
 VROOM Copyright (C) 2015-2020, Julien Coupey
-Version: 1.6.0
+Version: 1.7.0
 Usage:
 	vroom [OPTION]... "INPUT"
 	vroom [OPTION]... -i FILE
