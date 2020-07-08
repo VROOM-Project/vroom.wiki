@@ -1,21 +1,13 @@
-## Install on macOS
-
-Using Homebrew (current supported `vroom` version is `v1.6.0`):
-
-```bash
-brew install vroom
-```
-
 ## Build from sources
 
 ### Dependencies
 
-VROOM requires a compiler with support for C++14 and the [boost](http://www.boost.org/) and [OpenSSL](https://www.openssl.org/) libraries.
+VROOM requires a compiler with support for C++17 and depends on the `libasio` and `OpenSSL` libraries.
 
 On e.g. debian/Ubuntu:
 
 ```bash
-sudo apt install libssl-dev libboost-all-dev
+sudo apt install libssl-dev libasio-dev
 ```
 
 ### Build
@@ -30,7 +22,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.6.0
+git checkout v1.7.0
 ```
 
 #### Compile
@@ -40,3 +32,11 @@ make
 cd ..
 ```
 You can now run the executable at `./bin/vroom` (see [usage](https://github.com/VROOM-Project/vroom/wiki/Usage)).
+
+## Install on macOS
+
+Using Homebrew (current supported `vroom` version is `v1.6.0`):
+
+```bash
+brew install vroom
+```
