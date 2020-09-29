@@ -14,17 +14,17 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.6.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
+Using `v1.8.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 456 |
-| Median | 539 |
-| Longest | 652 |
+| Average | 476 |
+| Median | 543 |
+| Longest | 702 |
 
 | Quality |  |
 |:------------------|------------:|
-| Best known solutions | 13 (23.2\%) |
+| Best known solutions | 14 (25.0\%) |
 | Minimum gap | +0.00\% |
 | Median gap | +1.11\% |
 | Average gap | +1.75\% |
@@ -38,7 +38,7 @@ Comparison to best known solutions (BKS) targeting cumulated travel time (CTT). 
 |:------|---:|---:|---:|---:|----:|----:|------:|
 | BKS CNV | 10.0 | 3.0 | 13.25 | 5.36 | 12.88 | 6.25 | 485 |
 | BKS CTT | 828.38 | 589.86 | 1175.75 | 878.41 | 1340.02 | 1004.21 | 54,699 |
-| VROOM CNV | 10.0 | 3.0 | 13.33 | 4.36 | 13.13 | 5.25 | 469 |
+| VROOM CNV | 10.0 | 3.0 | 13.33 | 4.36 | 13.12 | 5.25 | 469 |
 | VROOM CTT | 828.38 | 589.86 | 1190.03 | 911.56 | 1359.48 | 1038.89 | 55,668 |
 | CTT gap | +0.00\% | +0.00\% | +1.21\% | +3.77\% | +1.45\% | +3.45\% | +1.77 |
 
@@ -56,15 +56,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.6.0` with `-x 5`.
+Using `v1.8.0` with `-x 5`.
 
 #### Computing times
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 256 |
-| Median | 256 |
-| Longest | 422 |
+| Average | 291 |
+| Median | 289 |
+| Longest | 504 |
 
 #### Quality
 
@@ -96,15 +96,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.6.0`.
+Using `v1.8.0`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 41ms | 754ms |
-| Longest computing time | 2.3s | 230.2s |
-| Jobs assigned | 99.5\% | 99.9\% |
-| Solutions with all jobs | 160 (84.7\%) | 168 (88.9\%) |
-| Best known solutions | 14 (7.4\%) | 41 (21.7\%) |
+| Median computing time | 41ms | 763ms |
+| Longest computing time | 2.4s | 269.1s |
+| Jobs assigned | 99.6\% | 99.9\% |
+| Solutions with all jobs | 158 (83.6\%) | 170 (90.0\%) |
+| Best known solutions | 13 (6.9\%) | 42 (22.2\%) |
 
 ### Gaps to best known solutions
 
@@ -113,9 +113,9 @@ Only reported for instances with all jobs assigned, so cost comparison makes sen
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
 | Minimum gap | +0.00\% | +0.00\% |
-| Median gap | +2.81\% | +0.97\% |
-| Average gap | +3.24\% | +1.69\% |
-| Worst gap | +16.41\% | +10.01\% |
+| Median gap | +2.84\% | +0.99\% |
+| Average gap | +3.25\% | +1.73\% |
+| Worst gap | +16.41\% | +11.00\% |
 
 # TSP
 
