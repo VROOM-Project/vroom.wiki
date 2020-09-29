@@ -22,7 +22,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.7.0
+git checkout v1.8.0
 ```
 
 #### Compile
