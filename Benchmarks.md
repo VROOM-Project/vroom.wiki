@@ -133,21 +133,21 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.3.0-rc.2`.
+Using `v1.8.0`.
 
-- Median computing time: 36 ms
-- Average gap to optimal solution: +2.79%
-- Worst gap to optimal solution: +6.37%
+- Median computing time: 35 ms
+- Average gap to optimal solution: +2.69%
+- Worst gap to optimal solution: +6.21%
 
 ### Examples
 
 |Instance | Size | Computing time | Gap|
 |:--------|-----:|:--------------:|:--:|
-|kroA100 | 100 | 5ms | +0.0\%|
-|a280 | 280 | 16ms | +1.12\%|
-|d657 | 657 | 98ms | +3.96\%|
-|u1060 | 1,060 | 288ms | +2.47\%|
-|u2152 | 2,152 | 1706ms | +4.36\%|
-|rl5915 | 5,915 | 25s | +2.14\%|
-|usa13509 | 13,509 |14m5s | +3.13\%|
-|d18512 | 18,512 | 34m40s | +2.99\%|
+|kroB100 | 100 | 5ms | +0.26\%|
+|a280 | 280 | 18ms | +1.12\%|
+|rat575 | 575 | 61ms | +3.35\%|
+|u1060 | 1,060 | 294ms | +3.04\%|
+|u2152 | 2,152 | 1824ms | +4.77\%|
+|rl5915 | 5,915 | 25s | +1.92\%|
+|usa13509 | 13,509 |14m18s | +2.81\%|
+|d18512 | 18,512 | 35m37s | +2.99\%|
