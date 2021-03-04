@@ -10,6 +10,14 @@ On e.g. debian/Ubuntu:
 sudo apt install libssl-dev libasio-dev
 ```
 
+In order to use the `plan` mode (`-c` flag), GLPK is required as a dependency:
+
+
+```bash
+sudo apt install libglpk-dev
+```
+ 
+
 ### Build
 
 #### Clone the repo
@@ -22,7 +30,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.8.0
+git checkout v1.9.0
 ```
 
 #### Compile
@@ -35,7 +43,7 @@ You can now run the executable at `./bin/vroom` (see [usage](https://github.com/
 
 ## Install on macOS
 
-Using Homebrew (current supported `vroom` version is `v1.6.0`):
+Using Homebrew (then run `vroom -h` to check supported version):
 
 ```bash
 brew install vroom
