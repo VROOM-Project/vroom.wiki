@@ -14,13 +14,13 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.8.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
+Using `v1.9.0` with `-x 5` and comparing to best known solutions targeting cumulated travel time ([more](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/VRPTW#optimization-objectives) on objectives).
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 476 |
-| Median | 543 |
-| Longest | 702 |
+| Average | 425 |
+| Median | 484 |
+| Longest | 652 |
 
 | Quality |  |
 |:------------------|------------:|
@@ -56,15 +56,15 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.8.0` with `-x 5`.
+Using `v1.9.0` with `-x 5`.
 
 #### Computing times
 
 | Computing times | (ms) |
 |:------------------|------------:|
-| Average | 291 |
-| Median | 289 |
-| Longest | 504 |
+| Average | 140 |
+| Median | 130 |
+| Longest | 283 |
 
 #### Quality
 
@@ -96,12 +96,12 @@ All required instances and scripts are available to [reproduce results](https://
 
 ### Global indicators
 
-Using `v1.8.0`.
+Using `v1.9.0`.
 
 | Exploration level | 0 (fastest) | 5 (best) |
 |:------------------|------------:|---------:|
-| Median computing time | 41ms | 763ms |
-| Longest computing time | 2.4s | 269.1s |
+| Median computing time | 41ms | 707ms |
+| Longest computing time | 2.4s | 132.5s |
 | Jobs assigned | 99.6\% | 99.9\% |
 | Solutions with all jobs | 158 (83.6\%) | 170 (90.0\%) |
 | Best known solutions | 13 (6.9\%) | 42 (22.2\%) |
