@@ -3,7 +3,7 @@
 Documentation for:
 
 - [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
-- [`v1.9.0`](https://github.com/VROOM-Project/vroom/blob/release/1.9/docs/API.md) (latest stable release).
+- [`v1.10.0`](https://github.com/VROOM-Project/vroom/blob/release/1.10/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -31,15 +31,16 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 VROOM can solve user-defined problems where the cost matrix comes from any other source than OSRM and is [explicitly provided](https://github.com/VROOM-Project/vroom/blob/release/1.3/docs/API.md#matrix).
 
-## Complete usage and options list for v1.9.0
+## Complete usage and options list for v1.10.0
 
 ```
 $ vroom -h
 VROOM Copyright (C) 2015-2021, Julien Coupey
-Version: 1.9.0
+Version: 1.10.0
 Usage:
 	vroom [OPTION]... "INPUT"
 	vroom [OPTION]... -i FILE
+	vroom [OPTION]...
 Options:
 	-a PROFILE:HOST (=car:0.0.0.0)	 routing server
 	-c,				 choose ETA for custom routes and report violations
@@ -47,7 +48,6 @@ Options:
 	-i FILE,			 read input from FILE rather than from stdin
 	-o OUTPUT,			 output file name
 	-p PROFILE:PORT (=car:5000),	 routing server port
-	-r ROUTER (=osrm),		 osrm, libosrm or ors
+	-r ROUTER (=osrm),		 osrm, libosrm, ors or valhalla
 	-t THREADS (=4),		 number of threads to use
 	-x EXPLORE (=5),		 exploration level to use (0..5)
-```
