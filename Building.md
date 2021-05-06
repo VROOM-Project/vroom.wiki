@@ -30,7 +30,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.9.0
+git checkout v1.10.0
 ```
 
 #### Compile
