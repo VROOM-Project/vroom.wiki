@@ -42,6 +42,39 @@ Comparison to best known solutions (BKS) targeting cumulated travel time (CTT). 
 | VROOM CTT | 828.38 | 589.86 | 1190.03 | 911.56 | 1359.48 | 1038.89 | 55,668 |
 | CTT gap | +0.00\% | +0.00\% | +1.21\% | +3.77\% | +1.45\% | +3.45\% | +1.77 |
 
+# MDVRP
+
+## Cordeau
+
+All required instances and scripts are available to [reproduce
+results](https://github.com/VROOM-Project/vroom-scripts/tree/master/benchmarks/MDVRP)
+on the [Cordeau et
+al. (1997)](http://vrp-rep.org/datasets/item/2017-0010.html) dataset.
+
+### Benchmark description
+
+33 instances with capacity constraints and a number of jobs ranging
+from 48 to 360 (average 176), with vehicles starting from 2 to 9
+depots.
+
+### Results
+
+Using `v1.10.0` with `-x 5`.
+
+| Computing times | (ms) |
+|:------------------|------------:|
+| Average | 1310 |
+| Median | 423 |
+| Longest | 5564 |
+
+| Quality |  |
+|:------------------|------------:|
+| Best known solutions | 5 (15.2\%) |
+| Minimum gap | +0.00\% |
+| Median gap | +1.67\% |
+| Average gap | +1.82\% |
+| Worst gap | +5.02\% |
+
 # PDPTW
 
 ## Li & Lim
