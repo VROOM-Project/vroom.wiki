@@ -10,7 +10,7 @@ We provide a python script that does exactly this, by computing the cost matrix 
 
 ```bash
 git clone https://github.com/VROOM-Project/vroom-scripts.git
-python ./vroom-scripts/src/add_osrm_matrix.py my_problem.json
+python3 ./vroom-scripts/src/add_osrm_matrix.py my_problem.json
 ```
 
 Default IP and port for OSRM can be adjusted in `./vroom-scripts/src/utils/osrm.py`. The problem described in  `my_problem_matrix.json` can now be solved without access to OSRM.
