@@ -24,7 +24,5 @@ The demo server at `http://solver.vroom-project.org` is hosted by [ens2m](https:
 See the [API documentation](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md) for input syntax.
 
 ```
-curl --header "Content-Type:application/json" --data '{"vehicles":[{"id":0,"start":[2.3526,48.8604],"end":[2.3526,48.8604]}],"jobs":[{"id":0,"location":[2.3691,48.8532]},{"id":1,"location":[2.2911,48.8566]}],"options":{"g":true}}' http://solver.vroom-project.org
+curl --header "Content-Type:application/json" --data '{"vehicles":[{"id":0,"start":[2.3526,48.8604],"end":[2.3526,48.8604]}],"jobs":[{"id":0,"location":[2.3691,48.8532]},{"id":1,"location":[2.2911,48.8566]}]}' http://solver.vroom-project.org
 ```
-
-The `"options":{"g":true}` in the above request will act as the command-line `-g` flag. Omitting it will result in solutions without detailed geometry and distance indicators.
