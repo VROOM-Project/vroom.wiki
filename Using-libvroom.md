@@ -2,7 +2,7 @@ VROOM can be used as a library from a C++ project.
 
 1. [Build from source](https://github.com/VROOM-Project/vroom/wiki/Building) in order to create the static library `lib/libvroom.a`;
 2. [Link the library](https://github.com/VROOM-Project/vroom/blob/master/libvroom_examples/makefile#L3) in your own project;
-3. Create and solve problem instances [from C++](https://github.com/VROOM-Project/vroom/blob/master/libvroom_examples/libvroom.cpp).
+3. [Create and solve problem instances](https://github.com/VROOM-Project/vroom/blob/master/libvroom_examples/libvroom.cpp) from C++.
 
 ## Important notes
 
