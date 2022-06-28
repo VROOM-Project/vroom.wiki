@@ -7,7 +7,8 @@
 ## Toolchain
 
 1. [[Building]]
-2. [[Usage]]
+2. [[Usage]] (command-line)
+3. [[Using libvroom]] from C++
 3. [[Demo server]]
 4. [[Benchmarks]]
 
