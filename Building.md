@@ -30,7 +30,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.12.0
+git checkout v1.13.0
 ```
 
 #### Fetch submodules
