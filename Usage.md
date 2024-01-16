@@ -3,7 +3,7 @@
 Documentation for:
 
 - [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
-- [`v1.13.0`](https://github.com/VROOM-Project/vroom/blob/release/1.13/docs/API.md) (latest stable release).
+- [`v1.14.0`](https://github.com/VROOM-Project/vroom/blob/release/1.14/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -31,12 +31,12 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 VROOM can solve user-defined problems where the cost matrix comes from any other source.
 
-## Complete usage and options list for v1.13.0
+## Complete usage and options list for v1.14.0
 
 ```
 $ vroom -h
 VROOM Copyright (C) 2015-2022, Julien Coupey
-Version: 1.13.0
+Version: 1.14.0
 
 A command-line utility to solve complex vehicle routing problems.
 
@@ -44,7 +44,9 @@ Usage:
   vroom [OPTION...] OPTIONAL INLINE JSON
 
  Solving options:
-  -a, --host arg     host for the routing profile (default: car:0.0.0.0)
+  -a, --host arg     host for the routing profile, optionally with a URL path, 
+                     e.g 'routing.openstreetmap.de/routed-car' (default: 
+                     car:0.0.0.0)
   -c, --choose-eta   choose ETA for custom routes and report violations
   -g, --geometry     add detailed route geometry and distance
   -h, --help         display this help and exit
