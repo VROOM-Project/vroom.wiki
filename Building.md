@@ -2,7 +2,7 @@
 
 ### Dependencies
 
-VROOM requires a compiler with support for C++17 and depends on the `libasio` and `OpenSSL` libraries.
+VROOM requires a compiler with support for C++20 and depends on the `libasio` and `OpenSSL` libraries.
 
 On e.g. debian/Ubuntu:
 
@@ -30,7 +30,7 @@ cd vroom/src/
 #### Checkout the latest stable release
 
 ```
-git checkout v1.13.0
+git checkout v1.14.0
 ```
 
 #### Fetch submodules
