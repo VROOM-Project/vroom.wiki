@@ -1,7 +1,7 @@
 # Welcome to the VROOM wiki!
 
 - To get an idea of what this is all about, check out the [demo frontend](http://map.vroom-project.org/). 
-- To get updates about the project, follow [@VroomProject](https://twitter.com/VroomProject) and [@VERSO_Optim](https://twitter.com/VERSO_Optim).
+- To get updates about the project, follow [@VROOM](https://en.osm.town/@VROOM) on Mastodon.
 - If you need support setting up your own instance or want to use route optimization as a service, please [get in touch](https://verso-optim.com/trial/) with the dev team at [Verso](https://verso-optim.com/).
 
 ## Toolchain
