@@ -16,7 +16,7 @@ The demo server at `http://solver.vroom-project.org` is hosted by [ens2m](https:
 - Firing requests on the whole planet *should* usually be fine, yet there is absolutely **no guarantee** regarding the geographical coverage. 
 - The appropriate attributions should be clearly mentioned
     * [OpenStreetMap](http://www.openstreetmap.org/) data under ODbL.
-    * [VROOM](http://vroom-project.org/) for optimization. 
+    * [Vroom](http://vroom-project.org/) for optimization. 
     * [OSRM](http://project-osrm.org/) for travel times and routes.
 
 ### Usage example
