@@ -2,8 +2,8 @@
 
 Documentation for:
 
+- [`v1.15.0`](https://github.com/VROOM-Project/vroom/blob/release/1.15/docs/API.md) (latest stable release).
 - [current `master`](https://github.com/VROOM-Project/vroom/blob/master/docs/API.md)
-- [`v1.14.0`](https://github.com/VROOM-Project/vroom/blob/release/1.14/docs/API.md) (latest stable release).
 
 ## Input and output
 
@@ -31,12 +31,12 @@ If the OSRM server is running on the same machine on the default port (5000), al
 
 VROOM can solve user-defined problems where the cost matrix comes from any other source.
 
-## Complete usage and options list for v1.14.0
+## Complete usage and options list for v1.15.0
 
 ```
 $ vroom -h
-VROOM Copyright (C) 2015-2022, Julien Coupey
-Version: 1.14.0
+VROOM Copyright (C) 2015-2025, Julien Coupey
+Version: 1.15.0
 
 A command-line utility to solve complex vehicle routing problems.
 
