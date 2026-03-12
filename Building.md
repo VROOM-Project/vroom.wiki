@@ -2,7 +2,7 @@
 
 ### Dependencies
 
-VROOM requires a compiler with support for C++20 and depends on the `libasio` and `OpenSSL` libraries.
+Vroom requires a compiler with support for C++20 and depends on the `libasio` and `OpenSSL` libraries.
 
 On e.g. debian/Ubuntu:
 
