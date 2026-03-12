@@ -21,7 +21,7 @@ The solution is written to standard output unless a file name is specified with 
 
 ## Use with OSRM
 
-VROOM will default to using OSRM for all routing-related matters, such as computing the cost matrix and getting the detailed route geometry once the solution is computed. See [how to build your own OSRM instance](https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM).
+Vroom will default to using OSRM for all routing-related matters, such as computing the cost matrix and getting the detailed route geometry once the solution is computed. See [how to build your own OSRM instance](https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM).
 
 If the OSRM server is running on the same machine on the default port (5000), all is fine. Otherwise the `-a` and `-p` options are required to set the corresponding address and port for the server (see complete usage and options list below).
 
